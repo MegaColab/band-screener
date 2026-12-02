@@ -1,0 +1,280 @@
+{
+ "as_of": "2026-12-02",
+ "generated_at": "2026-12-02 01:03 UTC",
+ "params": {
+  "threshold": 0.1,
+  "week_days": 5,
+  "bb_period": 20,
+  "bb_std": 2.0,
+  "band_mode": "live",
+  "liq_window": 60,
+  "liq_min_us": 5000000.0,
+  "liq_min_au": 1000000.0,
+  "rsi_period": 14,
+  "rsi_oversold": 30.0,
+  "rsi_overbought": 70.0
+ },
+ "hits": [
+  {
+   "ticker": "NVDA",
+   "market": "US",
+   "week_high": 171.5,
+   "upper": 243.98216,
+   "week_dist": -0.29708,
+   "qtd_dist": -0.00251,
+   "close_dist": -0.37475
+  },
+  {
+   "ticker": "KCN",
+   "market": "ASX",
+   "week_high": 4.21,
+   "upper": 5.43709,
+   "week_dist": -0.22569,
+   "qtd_dist": -0.08775,
+   "close_dist": -0.23305
+  },
+  {
+   "ticker": "FGX",
+   "market": "ASX",
+   "week_high": 1.3,
+   "upper": 1.39564,
+   "week_dist": -0.06853,
+   "qtd_dist": -0.00404,
+   "close_dist": -0.07569
+  },
+  {
+   "ticker": "FUEL",
+   "market": "ASX",
+   "week_high": 8.94,
+   "upper": 8.8723,
+   "week_dist": 0.00763,
+   "qtd_dist": 0.11583,
+   "close_dist": 0.0065
+  },
+  {
+   "ticker": "MFF",
+   "market": "ASX",
+   "week_high": 5.27,
+   "upper": 5.94023,
+   "week_dist": -0.11283,
+   "qtd_dist": -0.07748,
+   "close_dist": -0.11451
+  },
+  {
+   "ticker": "GOOG",
+   "market": "US",
+   "week_high": 292.45999,
+   "upper": 354.75916,
+   "week_dist": -0.17561,
+   "qtd_dist": 0.00138,
+   "close_dist": -0.17753
+  },
+  {
+   "ticker": "NST",
+   "market": "ASX",
+   "week_high": 24.98,
+   "upper": 27.30008,
+   "week_dist": -0.08498,
+   "qtd_dist": -0.02088,
+   "close_dist": -0.10916
+  },
+  {
+   "ticker": "TCL",
+   "market": "ASX",
+   "week_high": 15.39,
+   "upper": 15.04048,
+   "week_dist": 0.02324,
+   "qtd_dist": 0.02324,
+   "close_dist": 0.00928
+  },
+  {
+   "ticker": "VHY",
+   "market": "ASX",
+   "week_high": 86.94,
+   "upper": 87.6323,
+   "week_dist": -0.0079,
+   "qtd_dist": -0.0079,
+   "close_dist": -0.01509
+  },
+  {
+   "ticker": "SOL",
+   "market": "ASX",
+   "week_high": 48.24,
+   "upper": 48.46914,
+   "week_dist": -0.00473,
+   "qtd_dist": 0.01178,
+   "close_dist": -0.01938
+  },
+  {
+   "ticker": "A200",
+   "market": "ASX",
+   "week_high": 152.17999,
+   "upper": 158.12749,
+   "week_dist": -0.03761,
+   "qtd_dist": -0.03097,
+   "close_dist": -0.04476
+  },
+  {
+   "ticker": "VAS",
+   "market": "ASX",
+   "week_high": 112.6,
+   "upper": 117.34626,
+   "week_dist": -0.04045,
+   "qtd_dist": -0.03278,
+   "close_dist": -0.04735
+  },
+  {
+   "ticker": "IVV",
+   "market": "ASX",
+   "week_high": 74.55,
+   "upper": 79.86858,
+   "week_dist": -0.06659,
+   "qtd_dist": -0.06521,
+   "close_dist": -0.06834
+  },
+  {
+   "ticker": "VEU",
+   "market": "ASX",
+   "week_high": 119.74,
+   "upper": 125.75287,
+   "week_dist": -0.04781,
+   "qtd_dist": -0.0409,
+   "close_dist": -0.05012
+  },
+  {
+   "ticker": "NAB",
+   "market": "ASX",
+   "week_high": 37.83,
+   "upper": 45.12987,
+   "week_dist": -0.16175,
+   "qtd_dist": -0.0709,
+   "close_dist": -0.17416
+  },
+  {
+   "ticker": "NDQ",
+   "market": "ASX",
+   "week_high": 60.43,
+   "upper": 67.99116,
+   "week_dist": -0.11121,
+   "qtd_dist": -0.04135,
+   "close_dist": -0.11253
+  },
+  {
+   "ticker": "SOXX",
+   "market": "US",
+   "week_high": 142.27,
+   "upper": 176.98738,
+   "week_dist": -0.19616,
+   "qtd_dist": 0.12332,
+   "close_dist": -0.22079
+  },
+  {
+   "ticker": "RKLB",
+   "market": "US",
+   "week_high": 55.07,
+   "upper": 85.84285,
+   "week_dist": -0.35848,
+   "qtd_dist": -0.0881,
+   "close_dist": -0.3678
+  },
+  {
+   "ticker": "MSFT",
+   "market": "US",
+   "week_high": 509.14999,
+   "upper": 562.83591,
+   "week_dist": -0.09538,
+   "qtd_dist": -0.00655,
+   "close_dist": -0.13438
+  },
+  {
+   "ticker": "TLS",
+   "market": "ASX",
+   "week_high": 5.27,
+   "upper": 5.38622,
+   "week_dist": -0.02158,
+   "qtd_dist": -0.01972,
+   "close_dist": -0.02529
+  },
+  {
+   "ticker": "QBE",
+   "market": "ASX",
+   "week_high": 28.12,
+   "upper": 27.31425,
+   "week_dist": 0.0295,
+   "qtd_dist": 0.0295,
+   "close_dist": 0.01632
+  },
+  {
+   "ticker": "VCX",
+   "market": "ASX",
+   "week_high": 2.57,
+   "upper": 2.71197,
+   "week_dist": -0.05235,
+   "qtd_dist": -0.05235,
+   "close_dist": -0.07079
+  },
+  {
+   "ticker": "GPT",
+   "market": "ASX",
+   "week_high": 5.185,
+   "upper": 5.50473,
+   "week_dist": -0.05808,
+   "qtd_dist": -0.05173,
+   "close_dist": -0.06444
+  },
+  {
+   "ticker": "MAH",
+   "market": "ASX",
+   "week_high": 0.887,
+   "upper": 0.98187,
+   "week_dist": -0.09662,
+   "qtd_dist": 0.18651,
+   "close_dist": -0.10884
+  },
+  {
+   "ticker": "SHA",
+   "market": "ASX",
+   "week_high": 7.29,
+   "upper": 7.82105,
+   "week_dist": -0.0679,
+   "qtd_dist": 0.07275,
+   "close_dist": -0.07813
+  },
+  {
+   "ticker": "SFR",
+   "market": "ASX",
+   "week_high": 18.86,
+   "upper": 21.37493,
+   "week_dist": -0.11766,
+   "qtd_dist": 0.08234,
+   "close_dist": -0.12585
+  },
+  {
+   "ticker": "BFG",
+   "market": "ASX",
+   "week_high": 1.36,
+   "upper": 1.55026,
+   "week_dist": -0.12273,
+   "qtd_dist": -0.06468,
+   "close_dist": -0.14208
+  },
+  {
+   "ticker": "S32",
+   "market": "ASX",
+   "week_high": 4.52,
+   "upper": 5.01283,
+   "week_dist": -0.09831,
+   "qtd_dist": 0.0124,
+   "close_dist": -0.1033
+  },
+  {
+   "ticker": "BSL",
+   "market": "ASX",
+   "week_high": 34.77,
+   "upper": 32.31252,
+   "week_dist": 0.07605,
+   "qtd_dist": 0.07605,
+   "close_dist": 0.06166
+  }
+ ]
+}
