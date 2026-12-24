@@ -112,7 +112,9 @@ th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color:
 th[data-sort] { cursor: pointer; }
 th[data-sort]:hover { color: var(--ink); }
 tbody tr:last-child td { border-bottom: 0; }
-.tk { font-weight: 700; }
+.tk { font-weight: 700; color: var(--accent); text-decoration: none; }
+.tk:hover { text-decoration: underline; }
+.tv { font-size: .68rem; color: var(--muted); margin-left: 8px; }
 .mk { font-size: .72rem; color: var(--muted); margin-left: 6px; font-weight: 500; }
 .nm { display: block; font-size: .8rem; color: var(--muted); max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .chip { display: inline-block; font-size: .68rem; padding: 1px 7px; border-radius: 999px; background: var(--chip);
@@ -361,7 +363,8 @@ td.na { color: var(--muted); }
         var emphasised = upper ? g >= 0 : g < 0;
         var edgeLabel = (state.win === "week" ? "Week " : "QTD ") + (upper ? "high" : "low");
         return "<tr>" +
-          '<td><span class="tk">' + esc(r.ticker) + '</span><span class="mk">' + esc(r.market) + "</span>" +
+          '<td><a class="tk" target="_blank" rel="noopener" title="Open in my charts" href="https://charts.leadingitsolutions.com.au/?sym=' + encodeURIComponent(r.ticker + (r.market === "ASX" ? ".AX" : "")) + '">' + esc(r.ticker) + '</a><span class="mk">' + esc(r.market) + "</span>" +
+          '<a class="tv" target="_blank" rel="noopener" title="Open in TradingView" href="https://www.tradingview.com/symbols/' + (r.market === "ASX" ? "ASX-" : "") + encodeURIComponent(r.ticker.replace("-", ".")) + '/">TV</a>' +
           '<span class="nm">' + esc(r.name) + "</span>" + chips + "</td>" +
           '<td data-label="Gap"><span class="gap' + (emphasised ? " hit" : "") + '">' + pct(g) + "</span></td>" +
           '<td class="num" data-label="' + edgeLabel + '" title="' + (upper ? "High" : "Low") + " on " + esc(edgeDateOf(r)) + '">' + price(edgeOf(r)) + "</td>" +
