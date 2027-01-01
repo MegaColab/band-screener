@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-31",
- "generated_at": "2026-12-31 03:45 UTC",
+ "generated_at": "2027-01-01 03:53 UTC",
  "params": {
   "threshold": 0.1,
   "week_days": 5,
@@ -19,10 +19,10 @@
    "ticker": "NVDA",
    "market": "US",
    "week_high": 143.57001,
-   "upper": 242.26828,
-   "week_dist": -0.40739,
-   "qtd_dist": 0.00455,
-   "close_dist": -0.43587
+   "upper": 242.09362,
+   "week_dist": -0.40696,
+   "qtd_dist": 0.00527,
+   "close_dist": -0.44298
   },
   {
    "ticker": "KCN",
@@ -64,10 +64,10 @@
    "ticker": "GOOG",
    "market": "US",
    "week_high": 289.39001,
-   "upper": 352.52746,
-   "week_dist": -0.1791,
-   "qtd_dist": 0.00772,
-   "close_dist": -0.2103
+   "upper": 352.41451,
+   "week_dist": -0.17884,
+   "qtd_dist": 0.00805,
+   "close_dist": -0.21206
   },
   {
    "ticker": "NST",
@@ -163,28 +163,28 @@
    "ticker": "SOXX",
    "market": "US",
    "week_high": 143.83,
-   "upper": 176.97244,
-   "week_dist": -0.18727,
-   "qtd_dist": 0.12341,
-   "close_dist": -0.22123
+   "upper": 176.62019,
+   "week_dist": -0.18565,
+   "qtd_dist": 0.12565,
+   "close_dist": -0.23185
   },
   {
    "ticker": "RKLB",
    "market": "US",
-   "week_high": 58.46,
-   "upper": 85.72865,
-   "week_dist": -0.31808,
-   "qtd_dist": -0.08689,
-   "close_dist": -0.3764
+   "week_high": 57.47,
+   "upper": 85.52122,
+   "week_dist": -0.328,
+   "qtd_dist": -0.08467,
+   "close_dist": -0.39255
   },
   {
    "ticker": "MSFT",
    "market": "US",
    "week_high": 467.22,
-   "upper": 559.02072,
-   "week_dist": -0.16422,
-   "qtd_dist": 0.00023,
-   "close_dist": -0.17325
+   "upper": 558.35443,
+   "week_dist": -0.16322,
+   "qtd_dist": 0.00142,
+   "close_dist": -0.18097
   },
   {
    "ticker": "TLS",
